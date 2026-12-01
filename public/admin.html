@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>PagoDemo | Administración</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="admin.css">
+    </head>
+    <body>
+        <header class="topbar">
+            <a class="brand" href="/">
+                <span class="mark">P</span>Pago
+                <span class="light">Demo</span></a>
+                <span class="secure-top">Panel administrativo</span>
+            <b class="demo">⚗ MODO DEMOSTRACIÓN</b>
+        </header>
+        <main class="admin">
+            <div class="heading">
+                <div>
+                <p class="eyebrow">CENTRO DE CONTROL</p>
+                <h1>Resumen de transacciones</h1>
+                <p class="muted">Pagos de prueba registrados.</p>
+                </div>
+            <a href="/">← Volver al checkout</a>
+            </div>
+            <div class="stats"><article><span>Total operaciones</span><b id="count">0</b><small>Transacciones registradas</small></article><article><span>Pagos aprobados</span><b id="approved">0</b><small>Operaciones exitosas</small></article><article><span>Pagos rechazados</span><b id="rejected">0</b><small>Operaciones no aprobadas</small></article><article><span>Volumen aprobado</span><b id="volume">0,00 €</b><small>Importe ficticio acumulado</small></article></div><section class="panel table-panel"><div class="table-head"><div><h2>Actividad reciente</h2><p class="muted">Historial local de demostración</p></div><button id="refresh" class="outline">↻ Actualizar</button></div><div class="scroll"><table><thead><tr><th>Operación</th><th>Comprador</th><th>Método</th><th>Fecha</th><th>Importe</th><th>Estado</th></tr></thead><tbody id="rows"><tr><td colspan="6">Cargando…</td></tr></tbody></table></div><div class="table-foot"><span id="records">0 registros</span><button id="clear" class="danger">Reiniciar historial demo</button></div></section><p class="disclaimer">Todos los importes y movimientos son ficticios. No representan pagos reales.</p></main>
+            <script src="admin.js"></script>
+        </body>
+        </html>

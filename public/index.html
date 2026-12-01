@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es"><head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#0878e8">
+    <title>PagoDemo | Checkout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="/">
+        <span class="mark">P</span>Pago
+        <span class="light">Demo</span>
+    </a><span class="secure-top">▣ Pago de prueba</span>
+    <b class="demo">⚗ MODO DEMOSTRACIÓN</b>
+</header>
+<main class="shell">
+    <nav class="steps">
+        <b class="active">
+            <i>1</i> Medio de pago</b> <span></span><b>
+            <i>2</i> Confirmación</b><span></span><b>
+            <i>3</i> Comprobante
+        </b>
+     </nav>
+<div class="layout">
+    <section class="panel checkout">
+        <p class="eyebrow">CHECKOUT DE PRUEBA</p>
+        <h1>¿Cómo quieres pagar?</h1>
+        <p class="muted">Selecciona un medio de pago para continuar.</p>
+<form id="form">
+    <div class="methods"><label class="method selected">
+        <input type="radio" name="method" value="card" checked><span class="method-icon">▤</span><span>
+            <b>Tarjeta de crédito o débito</b><small>Tarjeta ficticia de demostración</small></span><strong class="brands">VISA　●●</strong></label>
+<label class="method"><input type="radio" name="method" value="wallet"><span class="method-icon wallet">▣</span><span><b>Billetera digital</b><small>Saldo simulado de PagoDemo</small></span></label>
+<label class="method"><input type="radio" name="method" value="yape"><span class="method-icon yape">Y</span><span><b>Yape (simulación)</b><small>Sin conexión externa</small></span></label></div>
+<div class="section"><h3>01　Datos del comprador</h3><div class="fields"><label>Nombre completo<input id="name" maxlength="80" placeholder="Ej. Alex García" required></label><label>Correo electrónico<input id="email" type="email" maxlength="120" placeholder="ejemplo@correo.com" required></label></div></div>
+<div class="section"><h3>02　Resultado de la simulación</h3><p class="muted small">Selecciona la respuesta que devolverá el sistema.</p><div class="scenarios"><label><input type="radio" name="scenario" value="approved" checked>🟢 Aprobado</label><label><input type="radio" name="scenario" value="rejected">🔴 Rechazado</label><label><input type="radio" name="scenario" value="cancelled">⚪ Cancelado</label></div></div>
+<div class="notice">ⓘ <span><b>Solo demostración.</b> No introduzcas números de tarjetas reales, CVV, PIN ni credenciales bancarias. El resultado se simula.</span></div>
+<button class="pay" id="pay">▤　 Simular pago de <b>49,90 €</b>　→</button><p class="secure-note">▣ Datos de prueba procesados por esta aplicación local.</p></form></section>
+<aside><section class="panel summary"><h2>🛒　Resumen de tu compra</h2><div class="product"><span>🔧</span><div><b>Taladro inalámbrico 20V</b><small>Cantidad: 1</small></div><strong>39,90 €</strong></div><div class="product"><span>🧰</span><div><b>Caja de herramientas</b><small>Cantidad: 1</small></div><strong>10,00 €</strong></div><hr><p>Subtotal <b>49,90 €</b></p><p>Envío <b class="green">Gratis</b></p><div class="total">Total a pagar <strong>49,90 €</strong></div><div class="protected">🛡️　<div><b>Compra protegida</b><small>Experiencia de pago simulada</small></div></div></section><section class="help"><b>¿Necesitas ayuda?</b><p>Esta pasarela funciona en modo de prueba.</p><a href="admin.html">Abrir panel administrativo →</a></section></aside></div>
+<section id="result" class="panel result hidden" aria-live="polite"><div id="symbol" class="symbol">✓</div><p class="eyebrow">RESULTADO DE LA OPERACIÓN</p><h2 id="result-title"></h2><p id="message" class="muted"></p><div id="receipt" class="receipt"></div><button id="again" class="pay">Realizar otra prueba</button><button id="print" class="outline">Imprimir comprobante</button></section></main><footer>PagoDemo · Proyecto educativo · Los pagos son simulados y no tienen valor financiero.</footer><script src="app.js"></script></body></html>
